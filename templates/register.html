@@ -1,0 +1,33 @@
+<h1>register  page</h1>
+
+<style>
+    body {
+        background-color: rgb(62, 48, 223);
+    }
+    div {
+        margin-top: 100px;
+        margin-left: 200px;
+    }
+    input {
+        display: block;
+        margin-bottom: 10px;
+
+    }
+
+</style>
+
+
+
+
+
+<div>
+<form method="POST" action="{{url_for('register')}}">
+    <input type="text" placeholder="ism kiriting" name="ism">
+    <input type="text"  placeholder="login kiriting.. " name="login"><br><br><hr>
+    <input type="text"  placeholder="parol kiriting.. " name="password"><br><br><br><hr>
+    <button type="submit">kirish</button>
+</form>
+
+</div>
+
+<a href="{{url_for('login')}}">loginga o'tish</a>
